@@ -1,0 +1,9 @@
+{
+  "id": "com.qtranslate.plugin.ocrspace",
+  "name": "OCR.Space",
+  "version": "${version}",
+  "author": "Mike",
+  "description": "OCR.Space Engine for QTranslate",
+  "minApiVersion": "2.0.0",
+  "icon": "icon.png"
+}
